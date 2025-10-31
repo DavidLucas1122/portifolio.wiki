@@ -11,7 +11,7 @@
 
 ## Objetivo
 S (Específico):
-Desenvolver e publicar um Portfólio Profissional online utilizando apenas HTML, CSS e JavaScript, para apresentar projetos, habilidades e experiências de forma clara. O objetivo é fortalecer a presença digital e aumentar as oportunidades de empregabilidade no setor de tecnologia.
+Desenvolver e publicar um Portfólio Profissional online utilizando apenas HTML e CSS , para apresentar projetos, habilidades e experiências de forma clara. O objetivo é fortalecer a presença digital e aumentar as oportunidades de empregabilidade no setor de tecnologia.
 
 M (Mensurável):
 Mensurar o sucesso do portfólio através de visualizações e interações com o mesmo. O objetivo é aumentar a visibilidade no Mercado de Trabalho através de redes como o LinkedIn. É necessário assim, cumprir a meta de 20% mais visibilidade em um espaço de 1 mês, medidos através do aumento de interatividade com o perfil.
@@ -28,10 +28,10 @@ Publicação finalizada em 23/10/2025, com ajustes e melhorias contínuas após 
 ## Justificativa do Projeto
 A criação de um portfólio profissional surgiu da necessidade de apresentar de forma mais organizadas e atrativa, alguns dos projetos desenvolvidos no curso de Desenvolvimento de Sistemas na Instituição SENAI Prof Vicente Amato.
 Segundo Google, o portfólio se justifica como uma ferramenta essencial para demonstrar competências técnicas e criativas, funcionando como um currículo interativo que evidencia a evolução do aluno e a aplicação prática dos conhecimentos adquiridos.
-Além disso, tecnologias acessíveis (HTML, CSS e JavaScript puro) garantem baixo custo, compatibilidade ampla e independência tecnológica.
+Além disso, tecnologias acessíveis (HTML e CSS puro) garantem baixo custo, compatibilidade ampla e independência tecnológica.
 
 ## Descrição do Projeto e principais requisitos
-Desenvolvimento de um Portfólio Profissional Web estruturado em HTML, CSS e JavaScript, com o objetivo de apresentar de forma organizada e atrativa as habilidades técnicas e projetos desenvolvidos do autor.
+Desenvolvimento de um Portfólio Profissional Web estruturado em HTML e CSS, com o objetivo de apresentar de forma organizada e atrativa as habilidades técnicas e projetos desenvolvidos do autor.
 O site servirá como vitrine digital para demonstrar competências, principalmente em desenvolvimento front-end e design responsivo, sendo uma ferramenta estratégica para inserção no mercado de tecnologia.
 
 ### Principais Requisitos
@@ -57,7 +57,7 @@ Header (Nome, Welcome, Job, Descrição Rápida)
 Seção 1 - Stacks Técnicas / Habilidades  
 Seção 2 - Projetos (Sites, APIs)  
 Seção 3 - Experiências Profissionais, Cursos Extracurriculares, Formação  
-Footer - Contato (e-mail e celular)  
+Footer - Contato (redes)  
 
 ### Restrições
 - Tecnologias: Limita-se o desenvolvimento sem nenhum framework
