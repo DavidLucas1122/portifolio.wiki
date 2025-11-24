@@ -87,7 +87,9 @@ Footer - Contato (redes)
 |Problemas com Deploy: Problemas com páginas caindo| Baixo |
 
 ## Mitigações
-- Bugs: Testes contínuos durante e após o desenvolvimento do site podem mitigar este problema
+- Bugs: Testes contínuos durante e após o desenvolvimento do site podem mitigar este problema`
+***
+`
 - Perda de prazo: Planejamento bem pensado sobre cada ação no desenvolvimento, assim administrando o tempo da melhor forma possível
 - Prblemas com Deploy: análise do log de build para identificar erros, verificando a configuração do ambiente de build, as dependências e as credenciais.
 
